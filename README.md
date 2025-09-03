@@ -1,7 +1,9 @@
 # Offensive Security Knowledge Base
 
 📚 A private collection of my **cheatsheets, books, and HackTheBox (HTB) writeups**.  
-This repository serves as my personal learning archive for offensive security, penetration testing, and red teaming.
+This repository serves as my personal learning archive for offensive security, penetration testing, and red teaming. 
+
+🛠 Readers can also find tools located [here] (https://github.com/adityaps6/tool_kit) which I often use for performing red teaming/offensive security activities on HTB. These are standard scripts that are budled together to focus on recon and enumeration.
 
 ---
 
