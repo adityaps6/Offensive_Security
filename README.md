@@ -1,52 +1,34 @@
 # Offensive Security Knowledge Base
 
-📚 A private collection of my **cheatsheets, books, and HackTheBox (HTB) writeups**.  
-This repository serves as my personal learning archive for offensive security, penetration testing, and red teaming. 
+My working notes on offensive security: enumeration, exploitation,
+privilege escalation and web attacks. These are the commands and
+workflows I actually reach for, kept in one place so I am not
+rediscovering them on the next engagement.
 
-🛠 Readers can also find tools located [here] (https://github.com/adityaps6/tool_kit) which I often use for performing red teaming/offensive security activities on HTB. These are standard scripts that are budled together to focus on recon and enumeration.
+Tooling I have written lives in a separate repository:
+[tool_kit](https://github.com/adityaps6/tool_kit).
 
----
+## Structure
 
-## 📂 Repository Structure
+- `Cheatsheet/` - SQLi, XSS, command injection, file upload, SSRF, ffuf,
+  curl, sqlmap, JavaScript deobfuscation, information gathering.
+- `NMAP/` - host discovery, basic and advanced port scans, post-scan work.
+- `Privelege Escalation/` - Linux privilege escalation checklist.
+- `Reverse Shells/` - common reverse shells and stabilising a shell.
+- `Crypto & Password Cracking/` - hashing basics, John the Ripper.
+- `Book Notes/` - notes taken while reading.
 
-- **Cheatsheets/** → Quick references for tools, techniques, and commands.  
-- **Books/** → PDFs, notes, and study materials.  
-- **HTB Writeups/** → Walkthroughs and solutions for HackTheBox machines and challenges which are private.  
+## Sources and attribution
 
----
+Some notes here follow the structure of third-party training material,
+including TryHackMe rooms and Hack The Box Academy modules. Those
+sections are study notes, not original work, and the platforms they come
+from own that content.
 
-## 🎯 Purpose
+No machine solutions, flags or walkthroughs for live Hack The Box targets
+are published here.
 
-This repository helps me:
-- Consolidate my offensive security notes in one place.  
-- Keep reusable commands, payloads, and workflows handy.  
-- Document CTF and HTB experiences for future reference.  
-- Build a long-term resource library for red teaming and penetration testing.  
+## Scope
 
----
-
-## ⚠️ Disclaimer
-
-- This repo is **private** and for **personal educational purposes only**.  
-- Writeups and notes are meant for learning and reference, **not misuse**.  
-- Respect the rules of CTFs and platforms like HTB — do not share solutions publicly.  
-
----
-
-## 🛠️ Tools & Topics Covered
-
-- Penetration Testing  
-- Enumeration & Exploitation  
-- Privilege Escalation  
-- Web Security (OWASP Top 10, API testing, etc.)  
-- Active Directory & Windows/Linux Exploitation  
-- Cryptography & Reverse Engineering  
-
----
-
-## 🚀 Ongoing
-
-This repo grows as I continue:  
-- Solving HTB machines & challenges  
-- Reading books and research papers  
-- Updating cheatsheets with new techniques  
+Everything in this repository is for authorised testing and study only:
+lab environments, CTF targets and systems I have permission to test.

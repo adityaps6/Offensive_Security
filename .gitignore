@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Never commit course material, books or machine solutions here.
+*.pdf
+*.epub
+*.mobi
+*.zip
